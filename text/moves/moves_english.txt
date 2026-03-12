@@ -1,0 +1,45 @@
+# Moves – English Translation
+#
+# Format:
+#   MOVE_ID | English Name | English Description
+#
+# Lines beginning with '#' are comments.
+
+# ── Normal ───────────────────────────────────────────────────────────────────
+MOVE_TACKLE       | Tackle          | A physical attack in which the user charges and slams into the target with its whole body.
+MOVE_SCRATCH      | Scratch         | Hard, pointed, sharp claws rake the target to inflict damage.
+MOVE_GROWL        | Growl           | The user growls in a cute way that makes opposing Cutiemon less wary. Lowers their Attack stat.
+MOVE_TAIL_WHIP    | Tail Whip       | The user wags its tail cutely, making opposing Cutiemon less wary. Lowers their Defense stat.
+MOVE_SING         | Sing            | A soothing, lullaby-like melody is played to induce drowsiness and sleep in the target.
+MOVE_SWIFT        | Swift           | Star-shaped rays are shot at the target. This attack never misses.
+MOVE_HYPER_BEAM   | Hyper Beam      | The target is attacked with a powerful beam. The user cannot move on the next turn.
+
+# ── Fire ─────────────────────────────────────────────────────────────────────
+MOVE_EMBER        | Ember           | The target is attacked with small flames. This may also inflict a burn.
+MOVE_FLAMETHROWER | Flamethrower    | The target is scorched with an intense blast of fire. This may also leave the target with a burn.
+MOVE_FIRE_BLAST   | Fire Blast      | The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn.
+
+# ── Water ────────────────────────────────────────────────────────────────────
+MOVE_WATER_GUN    | Water Gun       | The target is blasted with a forceful shot of water.
+MOVE_BUBBLE       | Bubble          | A spray of bubbles is forcefully ejected at the target. This may also lower the target's Speed stat.
+MOVE_SURF         | Surf            | The user attacks everything around it by swamping its surroundings with a giant wave.
+
+# ── Grass ────────────────────────────────────────────────────────────────────
+MOVE_VINE_WHIP    | Vine Whip       | The target is struck with slender, whiplike vines to inflict damage.
+MOVE_RAZOR_LEAF   | Razor Leaf      | Sharp-edged leaves are launched to slash at opposing Cutiemon. Critical hits land more easily.
+MOVE_SOLAR_BEAM   | Solar Beam      | In the first turn, the user absorbs sunlight. In the second turn, it fires a bundled beam.
+
+# ── Electric ─────────────────────────────────────────────────────────────────
+MOVE_THUNDER_SHOCK| ThunderShock    | A jolt of electricity crashes down on the target to inflict damage. This may also leave the target with paralysis.
+MOVE_THUNDERBOLT  | Thunderbolt     | A strong electric blast crashes down on the target. This may also leave the target with paralysis.
+MOVE_THUNDER      | Thunder         | A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis.
+
+# ── Psychic ──────────────────────────────────────────────────────────────────
+MOVE_CONFUSION    | Confusion       | The target is hit by a weak telekinetic force. This may also confuse the target.
+MOVE_PSYBEAM      | Psybeam         | The target is attacked with a peculiar ray. This may also confuse the target.
+MOVE_PSYCHIC      | Psychic         | The target is hit by a strong telekinetic force. This may also lower the target's Sp. Def stat.
+
+# ── Cute / Signature ─────────────────────────────────────────────────────────
+MOVE_CUTE_CHARM   | Cute Charm      | The user charms the target with its cuteness, making it infatuated and less likely to attack.
+MOVE_CUDDLE_BLAST | Cuddle Blast    | The user releases an adorable burst of energy that deals damage and may raise the user's Special Attack.
+MOVE_FLOOF_SLAM   | Floof Slam      | The user slams the target with its incredibly fluffy body. May lower the target's Speed.

@@ -1,0 +1,39 @@
+# Dialogue – English Translation
+#
+# Format:
+#   [SPEAKER_ID] "Dialogue line in English."
+#
+# Lines beginning with '#' are comments and are ignored by the build script.
+# Speaker IDs must match the IDs used in the base Cutiemon mod.
+
+# ── Intro / Title Screen ────────────────────────────────────────────────────
+[INTRO_NARRATOR] "Welcome to the world of Cutiemon!"
+[INTRO_NARRATOR] "This world is inhabited by creatures called Cutiemon!"
+
+# ── Professor ────────────────────────────────────────────────────────────────
+[PROF_INTRO] "Hello there! I am Professor Bloom."
+[PROF_INTRO] "People call me the Cutiemon Professor."
+[PROF_INTRO] "This world is inhabited far and wide by creatures called Cutiemon."
+[PROF_INTRO] "For some people, Cutiemon are pets. Others use them for battling."
+[PROF_INTRO] "As for myself, I study Cutiemon as a profession."
+[PROF_INTRO] "First, what is your name?"
+[PROF_START] "Your very own Cutiemon adventure is about to unfold."
+[PROF_START] "A world of dreams and adventures with Cutiemon awaits! Let's go!"
+
+# ── Rival ────────────────────────────────────────────────────────────────────
+[RIVAL_BATTLE_PRE]  "Hey! Don't think I'll go easy on you just because we're friends!"
+[RIVAL_BATTLE_WIN]  "You're pretty good! But I won't lose next time!"
+[RIVAL_BATTLE_LOSS] "Hmph! I let you win that one."
+
+# ── Generic NPCs ─────────────────────────────────────────────────────────────
+[NPC_TOWNFOLK_01] "I hear that Cutiemon come out more often when the weather is warm."
+[NPC_TOWNFOLK_02] "Wild Cutiemon can be found by walking through tall grass."
+[NPC_HEALER_01]   "Welcome! Shall I heal your Cutiemon?"
+[NPC_HEALER_YES]  "OK! We'll take your Cutiemon for a short time."
+[NPC_HEALER_DONE] "Thank you for waiting. We've restored your Cutiemon to full health!"
+[NPC_SHOPKEEP_01] "Hi there! Looking to buy something?"
+
+# ── Gym Leaders ──────────────────────────────────────────────────────────────
+[GYM1_LEADER_PRE]  "I have been waiting for a challenger like you!"
+[GYM1_LEADER_WIN]  "Incredible! You have defeated me. Here, take this badge."
+[GYM1_LEADER_LOSS] "You will have to train harder if you want to beat me."

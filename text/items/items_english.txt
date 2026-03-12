@@ -1,0 +1,37 @@
+# Items – English Translation
+#
+# Format:
+#   ITEM_ID | English Name | English Description
+#
+# Lines beginning with '#' are comments.
+
+# ── Poké Balls ───────────────────────────────────────────────────────────────
+ITEM_CUTEBALL     | Cute Ball       | A Cutiemon-themed ball for catching wild Cutiemon.
+ITEM_SUPERBALL    | Super Ball      | A higher-performance ball that makes it easier to catch Cutiemon.
+ITEM_ULTRABALL    | Ultra Ball      | An ultra-high performance ball that provides a higher success rate for catching Cutiemon.
+ITEM_MASTERBALL   | Master Ball     | The best ball available. It will catch any wild Cutiemon without fail.
+
+# ── Healing Items ────────────────────────────────────────────────────────────
+ITEM_POTION       | Potion          | Restores the HP of one Cutiemon by 20 points.
+ITEM_SUPERPOTION  | Super Potion    | Restores the HP of one Cutiemon by 50 points.
+ITEM_HYPERPOTION  | Hyper Potion    | Restores the HP of one Cutiemon by 200 points.
+ITEM_MAXPOTION    | Max Potion      | Fully restores the HP of a single Cutiemon.
+ITEM_FULLRESTORE  | Full Restore    | Fully restores the HP of one Cutiemon and heals any status conditions.
+ITEM_ANTIDOTE     | Antidote        | Cures a poisoned Cutiemon.
+ITEM_BURNHEAL     | Burn Heal       | Heals a single Cutiemon that is suffering from a burn.
+ITEM_ICEHEAL      | Ice Heal        | Defrost a single Cutiemon that has been frozen solid.
+ITEM_AWAKENING    | Awakening       | Rouses a Cutiemon from the sleep condition.
+ITEM_FULLHEAL     | Full Heal       | Cures all the status conditions of a single Cutiemon.
+ITEM_REVIVE       | Revive          | Revives a fainted Cutiemon, restoring half of its maximum HP.
+ITEM_MAXREVIVE    | Max Revive      | Revives a fainted Cutiemon, fully restoring its HP.
+
+# ── Berries ──────────────────────────────────────────────────────────────────
+ITEM_ORAN_BERRY   | Oran Berry      | A berry with a mix of flavors. Restores 10 HP when HP falls below half.
+ITEM_LEPPA_BERRY  | Leppa Berry     | Restores one move's PP by 10 when the move's PP reaches 0.
+ITEM_LUM_BERRY    | Lum Berry       | Cures any non-volatile status condition and confusion.
+
+# ── Key Items ────────────────────────────────────────────────────────────────
+ITEM_CUTEDEX      | Cutédex         | A device that records data on Cutiemon you have seen or caught.
+ITEM_CUTEGEAR     | Cutiégear       | A multi-purpose device that replaces town maps, radio, and more.
+ITEM_BICYCLE      | Bicycle         | A folding bicycle that can be used anywhere. Lets you travel faster.
+ITEM_FISHING_ROD  | Fishing Rod     | A rod for catching Cutiemon that live in the water.
