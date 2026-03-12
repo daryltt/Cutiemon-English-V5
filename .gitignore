@@ -1,0 +1,23 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Build artifacts
+*.o
+*.tmp
+
+# Base ROM / game files – do NOT commit copyrighted source files
+*.gba
+*.nds
+*.gb
+*.gbc
+*.rom
+*.iso
+*.bin
